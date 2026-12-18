@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf8f5">
-<title>루루 아티산 키캡 · 정식 디자인 4종</title>
-<meta name="description" content="턱 괴기, 일체형 찐빵, 다소곳이 앉기, 구름 위 루루. 네 가지 루루의 정식 3D 렌더를 V3 원본 시안과 비교해 보세요.">
+<title>루루 아티산 키캡 · 정식 디자인 3종</title>
+<meta name="description" content="턱 괴기, 다소곳이 앉기, 구름 위 루루. 세 가지 루루의 정식 3D 렌더를 V3 원본 시안과 비교해 보세요.">
 <link rel="canonical" href="https://leuconoe.github.io/lulu-keycaps/final/">
-<meta property="og:title" content="루루 아티산 키캡 · 정식 디자인 4종">
-<meta property="og:image" content="https://leuconoe.github.io/lulu-keycaps/final/assets/g-alt-hero.webp?v=04a244f6200c">
+<meta property="og:title" content="루루 아티산 키캡 · 정식 디자인 3종">
+<meta property="og:image" content="https://leuconoe.github.io/lulu-keycaps/final/assets/g-alt-hero.webp?v=62fb56472349">
 <style>
 :root{--ink:#352329;--berry:#972839;--line:#e5dcd5;--muted:#705f5e;--paper:#faf8f5}
 *{box-sizing:border-box}
@@ -45,12 +45,11 @@ h1 span{display:block;color:var(--berry);font-size:15px;letter-spacing:-.02em;ma
 .views button:hover,.switch button:hover,.close:hover{border-color:var(--berry)}
 button[aria-pressed=true]{background:var(--berry);border-color:var(--berry);color:white}
 .tip{margin-left:auto;color:var(--muted);font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.5vw,22px)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,22px)}
 article,figure{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 5px 18px #41212505}
 .shot{display:block;position:relative;width:100%;overflow:hidden;background:#ece9e7}
 img{width:100%;display:block;object-fit:contain}
 .shot img{aspect-ratio:1}
-img[src*="d-mounted"]{background:#303030}
 .shot .label{display:flex;align-items:center;justify-content:space-between;padding:7px 16px;font-size:14px;font-weight:bold;color:var(--berry);background:#fff1ed}
 .reference .label{color:#54485d;background:#f3eef6}
 .label:after,figure .shot:after{content:"↗";font-size:18px;line-height:1}
@@ -84,7 +83,6 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
 .switch[hidden]{display:none}
 .switch output{text-align:center;font-weight:bold;min-width:142px}
 @media(max-width:1100px){
- .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .tip{display:none}
  .views button{flex:1;padding-inline:6px}
 }
@@ -109,9 +107,10 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
  dialog{padding:12px}
  .dialog-head h2{font-size:18px}
 }
+@media(max-width:710px){.grid{grid-template-columns:minmax(0,1fr);max-width:450px;margin-inline:auto;gap:24px}}
 @media(max-width:560px){
  .copy{padding:12px}
- .grid,.examples{gap:9px}
+ .examples{gap:9px}
  article,figure{border-radius:14px}
  article p,.note,footer,.compare p{font-size:13px}
  .title{gap:6px;padding:12px 9px}
@@ -155,7 +154,7 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
     <nav aria-label="갤러리"><a href="#top" aria-current="page">정식 디자인</a><a href="#refs">실물 비교</a><a href="../v3/">V3 시안 ↗</a></nav>
   </div>
   <div class="intro">
-    <h1><span>정식 디자인 4종</span>루루 아티산 키캡</h1>
+    <h1><span>정식 디자인 3종</span>루루 아티산 키캡</h1>
     <div class="facts">
       <div><span>제작 방법</span><b>폴리젯(PolyJet) 방식</b></div>
       <div><span>예상 가격</span> <b>30,000원</b></div>
@@ -184,7 +183,7 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
       <div class="title"><b>B</b><h3>턱 괴기</h3></div>
       <button class="shot render" aria-haspopup="dialog">
         <span class="label" aria-hidden="true">3D 렌더 · 좌 45°</span>
-        <img src="assets/b-left45.webp?v=04a244f6200c" alt="B · 턱 괴기 3D 렌더 좌 45° 이미지 확대">
+        <img src="assets/b-left45.webp?v=62fb56472349" alt="B · 턱 괴기 3D 렌더 좌 45° 이미지 확대">
       </button>
       <button class="shot reference" aria-haspopup="dialog">
         <span class="label" aria-hidden="true">V3 원본 시안</span>
@@ -192,23 +191,11 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
       </button>
       <p class="copy">달과 별을 새긴 라벤더색 체크 키캡에 살포시 턱을 기댔어요.</p>
     </article>
-    <article id="cardD" data-slug="d" data-first="right45">
-      <div class="title"><b>D</b><h3>일체형 찐빵</h3></div>
-      <button class="shot render" aria-haspopup="dialog">
-        <span class="label" aria-hidden="true">3D 렌더 · 우 45°</span>
-        <img src="assets/d-right45.webp?v=04a244f6200c" alt="D · 일체형 찐빵 3D 렌더 우 45° 이미지 확대">
-      </button>
-      <button class="shot reference" aria-haspopup="dialog">
-        <span class="label" aria-hidden="true">V3 원본 시안</span>
-        <img src="../v3/lulu_keycap_D_v03.png?rev=ae34bd33ee" alt="D · 일체형 찐빵 V3 원본 시안 이미지 확대" loading="lazy">
-      </button>
-      <p class="copy">빨간 망토를 두른 통통한 몸이 키캡 아래까지 둥글게 이어져요.</p>
-    </article>
     <article id="cardE" data-slug="e" data-first="right45">
       <div class="title"><b>E</b><h3>다소곳이 앉기</h3></div>
       <button class="shot render" aria-haspopup="dialog">
         <span class="label" aria-hidden="true">3D 렌더 · 우 45°</span>
-        <img src="assets/e-right45.webp?v=04a244f6200c" alt="E · 다소곳이 앉기 3D 렌더 우 45° 이미지 확대">
+        <img src="assets/e-right45.webp?v=62fb56472349" alt="E · 다소곳이 앉기 3D 렌더 우 45° 이미지 확대">
       </button>
       <button class="shot reference" aria-haspopup="dialog">
         <span class="label" aria-hidden="true">V3 원본 시안</span>
@@ -220,7 +207,7 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
       <div class="title"><b>G-ALT</b><h3>구름 위 루루</h3></div>
       <button class="shot render" aria-haspopup="dialog">
         <span class="label" aria-hidden="true">3D 렌더 · 우 45°</span>
-        <img src="assets/g-alt-right45.webp?v=04a244f6200c" alt="G-ALT · 구름 위 루루 3D 렌더 우 45° 이미지 확대">
+        <img src="assets/g-alt-right45.webp?v=62fb56472349" alt="G-ALT · 구름 위 루루 3D 렌더 우 45° 이미지 확대">
       </button>
       <button class="shot reference" aria-haspopup="dialog">
         <span class="label" aria-hidden="true">V3 원본 시안</span>
@@ -241,10 +228,10 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
       <figure>
         <figcaption class="compare-title"><span>루루 · 장착 렌더</span>
           <select aria-label="비교할 루루 디자인">
-            <option value="b">B</option><option value="d">D · 측면</option><option value="e">E</option><option value="g-alt" selected>G-ALT</option>
+            <option value="b">B</option><option value="e">E</option><option value="g-alt" selected>G-ALT</option>
           </select>
         </figcaption>
-        <button class="shot" id="example" aria-haspopup="dialog"><img src="assets/g-alt-mounted.webp?v=04a244f6200c" alt="G-ALT · 구름 위 루루 장착 이미지 확대"></button>
+        <button class="shot" id="example" aria-haspopup="dialog"><img src="assets/g-alt-mounted.webp?v=62fb56472349" alt="G-ALT · 구름 위 루루 장착 이미지 확대"></button>
       </figure>
       <figure>
         <figcaption class="compare-title"><span>키피스룸 · 실물 사진</span><a href="https://smartstore.naver.com/keypiece/products/13854978727" target="_blank" rel="noopener noreferrer">삥삥이 세트 ↗</a></figcaption>
@@ -253,7 +240,7 @@ dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;backg
     </div>
   </section>
 </main>
-<footer><div><span>루루 아티산 키캡 · 정식 디자인 4종</span><a href="#top">맨 위로 ↑</a></div></footer>
+<footer><div><span>루루 아티산 키캡 · 정식 디자인 3종</span><a href="#top">맨 위로 ↑</a></div></footer>
 <dialog aria-labelledby="large-title">
   <div class="dialog-head"><h2 id="large-title"></h2><button class="close" autofocus>닫기 ×</button></div>
   <img alt="">
@@ -278,8 +265,8 @@ const nameOf = card => card.querySelector('b').textContent + ' · ' + card.query
 function display(img, card, index, enlarge = true) {
   const slug = card.dataset.slug;
   const view = angles[index].dataset.view;
-  const label = view === 'mounted' && slug === 'd' ? '장착 측면' : angles[index].textContent;
-  img.src = 'assets/' + slug + '-' + view + '.webp?v=04a244f6200c';
+  const label = angles[index].textContent;
+  img.src = 'assets/' + slug + '-' + view + '.webp?v=62fb56472349';
   img.alt = nameOf(card) + ' 3D 렌더 ' + label + (enlarge ? ' 이미지 확대' : '');
   return label;
 }
