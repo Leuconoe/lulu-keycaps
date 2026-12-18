@@ -3,14 +3,14 @@
 <meta property="og:title" content="루루 아티산 키캡 · V1"><meta property="og:image" content="https://leuconoe.github.io/lulu-keycaps/v1/lulu_keycap_A_v01.png">
 <style>
 *{box-sizing:border-box}body{font:15px/1.55 'Malgun Gothic',sans-serif;color:#322936;background:#faf7f4;margin:auto;width:min(1320px,94vw);padding:32px 0 80px;word-break:keep-all}h1{font-size:clamp(26px,4vw,43px);letter-spacing:-.06em;line-height:1.25;margin:7px 0 13px}h2{margin:32px 0 15px;letter-spacing:-.04em}small,b{color:#a02e35;letter-spacing:.06em;font-weight:700}p{color:#655d63;margin:4px 0 14px}a{color:#9f3339;text-underline-offset:4px}section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}article{min-width:0;background:#fff;border-radius:18px;overflow:hidden;border:1px solid #e9dfdc;position:relative}img{width:100%;display:block;object-fit:contain;aspect-ratio:1;image-orientation:from-image}article div{padding:14px 18px 18px}h3{margin:0 0 5px;font-size:19px}article p{margin:0;font-size:14px}nav{padding:12px 0 16px;background:#faf7f4f7;position:sticky;top:0;z-index:1;display:flex;gap:10px;align-items:center;flex-wrap:wrap}button,label{cursor:pointer;background:#fff;border:1px solid #ddcfce;border-radius:24px;padding:7px 14px;font:inherit;font-weight:bold;color:#523440}label{position:absolute;top:12px;right:12px;box-shadow:0 2px 8px #33222212}input{accent-color:#b22f43}label:has(:checked),button[aria-pressed=true]{background:#952e37;color:white}article:has(:checked){outline:3px solid #a12e38}section.comparing{grid-template-columns:repeat(2,1fr)}.comparing article:not(:has(:checked)){display:none}button:disabled{opacity:.45;cursor:default}.pair{display:grid;grid-template-columns:1fr 1fr;background:#eee7e2;padding:0;gap:8px}.pair a{display:block;overflow:hidden;background:white}.pair a:first-child img{object-fit:cover;transform:scale(1.72);object-position:50% 54%;transform-origin:50% 59%}.pair a:nth-child(2) img{padding:6%}#raw{grid-template-columns:repeat(2,1fr)}#web{grid-template-columns:repeat(4,1fr)}details{margin-top:32px;border-top:1px solid #e5d8d5;padding-top:15px}summary{font-size:19px;font-weight:700;cursor:pointer}footer{margin-top:30px;color:#665e61} @media(max-width:940px){section,#web{grid-template-columns:repeat(2,1fr)}#raw{grid-template-columns:1fr}} @media(max-width:560px){section,#web,section.comparing{grid-template-columns:1fr}nav{font-size:13px;gap:6px}}
-html{scroll-padding-top:110px}body{background:#faf8f5;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.025em}
+html{scroll-padding-top:135px}#choices{scroll-margin-top:16px}article:target{outline:3px solid #ae3340}nav{max-width:100%}body{background:#faf8f5;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.025em}
 .top,.tabbar,.controls,.tags{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.top{justify-content:space-between;border-bottom:1px solid #e6ded7;padding-bottom:15px;margin-bottom:22px}
 .tabbar a,.controls a,.tags span{color:#56373c;background:#fff;border:1px solid #e3d9d6;border-radius:30px;text-underline-offset:4px;text-decoration:none;font-weight:bold;padding:7px 15px}
 .tabbar [aria-current],.tags span:last-child{color:white;background:#992631;border-color:#992631}.tags{margin:14px 0;font-size:16px}.tags span:first-child{background:#fbe8e4;color:#8c2832;border-color:transparent}
 nav{z-index:3;top:-1px;background:#faf8f5f7;border-bottom:1px solid #e4dcd8;margin-bottom:18px}.controls{margin-left:auto}
-article{box-shadow:0 5px 22px #55220f05}article a:hover img{opacity:.9}article div{padding-bottom:12px}article h3 b{display:inline-block;min-width:24px}
+article{box-shadow:0 5px 22px #55220f05}article a:hover img{opacity:.9}article div{padding-bottom:12px}article .before{margin-right:15px}article h3 b{display:inline-block;min-width:24px}
 article label{font-size:14px;background:#fffcfaee;top:10px;right:10px;padding:6px 12px}
-.match{padding:5px 0;color:#962633;background:transparent;border:0;font-size:14px;margin-top:8px}
+.before,.match{padding:5px 0;color:#962633;background:transparent;border:0;font-size:14px;margin-top:8px}
 #refs{border-top:1px solid #e3dcd5;margin:35px 0;padding-top:4px}#refs h2{margin-bottom:6px}
 .panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1060px;margin:18px auto}
 figure{margin:0;min-width:0;background:white;padding:12px;border:1px solid #e6dad3;border-radius:17px}
@@ -20,8 +20,17 @@ figure p{margin:5px 2px;font-size:14px}figure a{overflow:hidden;display:block;bo
 #refCard.clip img{object-fit:cover;transform:scale(1.48)}
 #refs a,footer a{text-underline-offset:4px}strong{color:#932434}
 @media(max-width:680px){body{padding-top:18px}.top{gap:6px}.tags{font-size:14px;gap:6px}.tags span{padding:6px 12px}.controls{margin:0;gap:6px}.controls a,button{padding:6px 10px}nav{font-size:13px;gap:6px;padding:10px 0}figure{padding:6px;border-radius:12px}.panes{gap:6px}figure p,figure select{font-size:12px}figure select{padding:6px 2px}figure small{font-size:11px}h2{font-size:21px}article label{font-size:13px}}
+
+#variants{margin-top:30px;padding-top:8px;border-top:1px solid #e4dcd8}
+#variants h2{margin-top:16px}.versionpick{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}
+.versionpick button{padding:7px 17px}.before{margin-right:14px}
+.gallerynote{font-size:13px;color:#a52d39;margin-bottom:6px;font-weight:bold}
+#variants label{position:static}
+#seat{display:grid;grid-template-columns:1.45fr 1fr;gap:24px;align-items:center;border-radius:16px;background:white;padding:20px}
+#seat img{aspect-ratio:auto;border-radius:12px}#seat h2{margin:0 0 14px}
+@media(max-width:760px){#seat{grid-template-columns:1fr}.versionpick button{padding:6px 12px}}
 </style></head><body id="top">
-<header><div class="top"><small>FLYING LU　 /　 CHERRY 1U</small><div class="tabbar"><a href="../v1/" aria-current="page">V1 · 최신</a></div></div>
+<header><div class="top"><small>FLYING LU　 /　 CHERRY 1U</small><div class="tabbar"><a href="../v1/" aria-current="page">V1</a><a href="../v2/" >V2 · 최신</a></div></div>
 <h1>루루 아티산 키캡</h1><div class="tags"><span>UV 레진 출력임으로 도색 걱정 없음</span><span>예상 가격 45,000~55,000원</span></div>
 <p>V1 시안 9종입니다. 이미지를 누르면 원본이 열립니다. 마음에 드는 시안을 체크해 나란히 비교해 보세요.</p>
 <p>루루 이미지는 AI로 만든 디자인 시안입니다. 실제 출력물의 색상과 마감은 달라질 수 있습니다.</p></header>
@@ -103,7 +112,7 @@ el('reset').onclick=reset;document.querySelectorAll('.tech input,select').forEac
 
 const refSource=[
  ['keypiece-set.png','https://smartstore.naver.com/keypiece/products/13854978727','키피스룸 · 삥삥이 세트'],
- ['https://i.ytimg.com/vi/WQXZH-z7hw8/maxresdefault.jpg','https://www.youtube.com/watch?v=WQXZH-z7hw8','김캔들 · 햄찌 착용 영상'],
+ ['https://i.ytimg.com/vi/WQXZH-z7hw8/maxresdefault.jpg','https://www.youtube.com/watch?v=WQXZH-z7hw8','김캔들 · 햄찌 장착 영상'],
  ['https://i.ytimg.com/vi/iHHPZhZcgNc/maxresdefault.jpg','https://www.youtube.com/watch?v=iHHPZhZcgNc','몽땅 · 햄찌 영상']
 ];
 function matchPair(){
