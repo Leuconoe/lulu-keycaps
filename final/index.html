@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf8f5">
+<title>루루 아티산 키캡 · 정식 디자인 4종</title>
+<meta name="description" content="턱 괴기, 일체형 찐빵, 다소곳이 앉기, 구름 위 루루. 네 가지 루루의 정식 3D 렌더와 키보드 장착 모습을 비교해 보세요.">
+<link rel="canonical" href="https://leuconoe.github.io/lulu-keycaps/final/">
+<meta property="og:title" content="루루 아티산 키캡 · 정식 디자인 4종">
+<meta property="og:image" content="https://leuconoe.github.io/lulu-keycaps/final/assets/g-alt-hero.webp?v=70ddf6b3cc01">
+<style>
+:root{--ink:#352329;--berry:#972839;--line:#e5dcd5;--muted:#705f5e;--paper:#faf8f5}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.025em;word-break:keep-all}
+body:has(dialog[open]){overflow:hidden}
+header,main,footer{max-width:1500px;margin:auto;padding-inline:clamp(14px,4vw,68px)}
+a{color:var(--berry);text-underline-offset:4px}
+button,select{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{border:0;background:none;padding:0}
+button,a,select{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #2466ad;outline-offset:3px}
+a:hover{text-decoration:underline}
+p,h1,h2,h3,figure{margin:0}
+.bar,nav,.intro,.facts,.views,.title,.compare-title,.dialog-head,.switch,footer>div{display:flex;align-items:center}
+.bar,.intro,.compare-title,.dialog-head,footer>div{justify-content:space-between}
+.bar{border-bottom:1px solid var(--line);padding:20px 0;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--berry);font:bold 16px/1 Arial,sans-serif;letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+.brand svg{width:39px;height:34px}
+nav{gap:24px;font-size:14px;font-weight:bold}
+nav a{text-decoration:none;color:var(--muted)}
+nav [aria-current]{color:var(--berry);border-bottom:2px solid}
+.intro{margin:32px 0 8px;flex-wrap:wrap;gap:16px}
+h1{font-size:clamp(34px,3.4vw,50px);letter-spacing:-.065em;line-height:1.25}
+h1 span{display:block;color:var(--berry);font-size:15px;letter-spacing:-.02em;margin:0 0 7px}
+.facts{gap:20px;border-left:2px solid #eac4c2;padding-left:20px}
+.facts span{display:block;color:var(--muted);font-size:13px}
+.facts b{color:var(--berry);font-size:18px}
+.note,article p,.compare p,footer{color:var(--muted);font-size:14px}
+.views{gap:6px;position:sticky;top:0;z-index:1;background:var(--paper);padding:16px 0;margin:8px 0 4px}
+.views button,.switch button,.close,select{border-radius:24px;background:#fff;border:1px solid var(--line);min-height:42px;padding:7px 18px;font-weight:700;font-size:15px}
+.views button:hover,.switch button:hover,.close:hover{border-color:var(--berry)}
+button[aria-pressed=true]{background:var(--berry);border-color:var(--berry);color:white}
+.tip{margin-left:auto;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.5vw,22px)}
+article,figure{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 5px 18px #41212505}
+.shot{display:block;position:relative;width:100%;aspect-ratio:1;overflow:hidden;background:#ece9e7}
+img{width:100%;display:block;object-fit:contain}
+.shot img{height:100%;position:absolute;inset:0}
+img[src*="d-mounted"]{background:#303030}
+.shot:after{content:"↗";display:grid;place-items:center;position:absolute;bottom:12px;right:12px;width:34px;height:34px;background:#fffcf9ed;border-radius:50%;font-size:20px;line-height:1}
+.shot:hover:after{background:var(--berry);color:white}
+.shot:focus-visible{outline-offset:-4px}
+.shot small{position:absolute;left:0;bottom:12%;width:100%;color:white}
+.copy{padding:18px}
+.title{gap:9px;margin-bottom:7px}
+h3{font-size:clamp(17px,1.5vw,22px);letter-spacing:-.04em;line-height:1.3}
+.title b{display:inline-grid;place-items:center;min-width:29px;min-height:28px;padding:0 8px;border-radius:9px;background:#fce7e5;color:var(--berry);font:bold 14px/1.4 Arial,sans-serif;letter-spacing:0}
+#cardB b{color:#694986;background:#f0e8fa}
+#cardG_alt b{color:#1b5d82;background:#e1f2fe}
+.compare{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:5%;margin:56px 0 32px;padding:40px 0 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(22px,2vw,30px);line-height:1.35;letter-spacing:-.05em}
+.compare p{margin:12px 0}
+.compare a{font-size:14px;font-weight:bold}
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+figure{padding:12px}
+.compare-title{gap:6px;min-height:44px;padding:0 2px 10px;font-size:14px;font-weight:bold;flex-wrap:wrap}
+select{font-size:14px;min-height:36px;padding:5px 9px}
+figure img{aspect-ratio:1;border-radius:10px;background:var(--paper)}
+footer>div{padding:20px 0 40px;gap:8px;border-top:1px solid var(--line)}
+dialog{width:min(940px,96vw);max-width:96vw;max-height:96vh;max-height:96dvh;background:var(--paper);color:inherit;border:0;border-radius:20px;padding:14px 18px;overscroll-behavior:contain}
+dialog::backdrop{background:#21131bc9}
+.dialog-head{margin-bottom:12px;gap:8px}
+.dialog-head h2{font-size:20px}
+.close{padding:6px 15px}
+dialog img{height:min(70vh,88vw);height:min(70dvh,88vw);border-radius:10px;background:#eeeae6;touch-action:pan-y pinch-zoom}
+.switch{justify-content:center;gap:12px;margin:14px 0 0}
+.switch output{text-align:center;font-weight:bold;min-width:142px}
+@media(max-width:1100px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tip{display:none}
+ .compare{display:block;margin-top:36px;padding-top:28px}
+ .examples{margin-top:16px}
+ .views button{flex:1;padding-inline:6px}
+}
+@media(max-width:790px){
+ .views{display:grid;grid-template-columns:repeat(4,1fr);padding:10px 0;margin-bottom:2px}
+ .views button{font-size:14px;min-height:38px}
+ html{scroll-padding-top:112px}
+ .intro{margin-top:22px;gap:14px}
+ .facts{border:0;padding:0;gap:24px}
+ .facts b{font-size:16px}
+ .bar{padding:14px 0}
+ nav{gap:14px;font-size:13px}
+ .brand{font-size:13px;gap:6px}
+ .brand svg{width:32px;height:28px}
+ .switch{gap:6px}
+ .switch button{padding:6px 12px;font-size:14px}
+ .switch output{min-width:116px;font-size:14px}
+ dialog{padding:12px}
+ .dialog-head h2{font-size:18px}
+}
+@media(max-width:560px){
+ .copy{padding:12px}
+ .grid,.examples{gap:9px}
+ article,figure{border-radius:14px}
+ article p,.note,footer,.compare p{font-size:13px}
+ .title{display:block}
+ h3{font-size:16px;margin-top:7px}
+ .title b{min-height:21px;min-width:24px;border-radius:6px;font-size:12px}
+ .shot:after{right:7px;bottom:7px;width:25px;height:25px;font-size:16px}
+ .shot small{bottom:8%;font-size:12px}
+ .compare-title{align-items:flex-start;flex-direction:column;justify-content:space-between;font-size:13px;min-height:74px}
+ .compare-title a{font-size:13px;padding:8px 0}
+ figure{padding:7px}
+ select{width:100%}
+ .brand{letter-spacing:.06em}
+ nav{gap:11px}
+}
+@media(max-width:375px){
+ .brand{font-size:11px}
+ nav{font-size:12px;gap:8px}
+ .facts{gap:15px}
+ .facts b{font-size:14px}
+ .views button{font-size:13px}
+ .copy{padding:9px}
+ .switch button{padding-inline:7px}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="bar">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 44 36" aria-hidden="true" fill="currentColor">
+        <path d="M5 15C0 12 0 4 3 2s10 0 13 4a27 27 0 0 1 12 0c3-4 10-6 13-4s3 10-2 13C49 42-5 42 5 15Z"/>
+        <g fill="#fff6f2"><circle cx="13" cy="17" r="2"/><circle cx="31" cy="17" r="2"/><ellipse cx="22" cy="24" rx="8" ry="5"/></g>
+        <circle cx="19.5" cy="24" r="1.4"/><circle cx="24.5" cy="24" r="1.4"/>
+      </svg>FLYING LU
+    </a>
+    <nav aria-label="갤러리"><a href="#top" aria-current="page">정식 디자인</a><a href="#refs">실물 비교</a><a href="../v3/">V3 시안 ↗</a></nav>
+  </div>
+  <div class="intro">
+    <h1><span>정식 디자인 4종</span>루루 아티산 키캡</h1>
+    <div class="facts">
+      <div><span>UV 레진 출력</span><b>별도 도색 없이 제작</b></div>
+      <div><span>예상 가격</span><b>45,000~55,000원</b></div>
+    </div>
+  </div>
+  <p class="note">루루 이미지는 3D 렌더입니다. 실제 출력물의 색감과 마감, 키보드 호환성은 아직 확인 전입니다.</p>
+</header>
+<main>
+  <div class="views" role="group" aria-label="네 디자인의 보기 각도">
+    <button data-view="hero" aria-pressed="true">대표</button>
+    <button data-view="mounted" aria-pressed="false">장착</button>
+    <button data-view="front" aria-pressed="false">정면</button>
+    <button data-view="right" aria-pressed="false">오른쪽</button>
+    <button data-view="rear" aria-pressed="false">뒤 45°</button>
+    <button data-view="back" aria-pressed="false">뒷면</button>
+    <button data-view="left" aria-pressed="false">왼쪽</button>
+    <button data-view="top" aria-pressed="false">윗면</button>
+    <span class="tip">이미지를 누르면 크게 볼 수 있어요</span>
+  </div>
+  <section class="grid" aria-label="루루 정식 디자인">
+    <article id="cardB" data-slug="b">
+      <button class="shot" aria-haspopup="dialog"><img src="assets/b-hero.webp?v=70ddf6b3cc01" alt="B · 턱 괴기 대표 이미지 확대"></button>
+      <div class="copy"><div class="title"><b>B</b><h3>턱 괴기</h3></div><p>달과 별을 새긴 라벤더색 체크 키캡에 살포시 턱을 기댔어요.</p></div>
+    </article>
+    <article id="cardD" data-slug="d">
+      <button class="shot" aria-haspopup="dialog"><img src="assets/d-hero.webp?v=70ddf6b3cc01" alt="D · 일체형 찐빵 대표 이미지 확대"><small hidden>장착 측면</small></button>
+      <div class="copy"><div class="title"><b>D</b><h3>일체형 찐빵</h3></div><p>빨간 망토를 두른 통통한 몸이 키캡 아래까지 둥글게 이어져요.</p></div>
+    </article>
+    <article id="cardE" data-slug="e">
+      <button class="shot" aria-haspopup="dialog"><img src="assets/e-hero.webp?v=70ddf6b3cc01" alt="E · 다소곳이 앉기 대표 이미지 확대"></button>
+      <div class="copy"><div class="title"><b>E</b><h3>다소곳이 앉기</h3></div><p>두 앞발을 모으고 앉은 루루의 등 뒤로 망토가 봉긋 솟았어요.</p></div>
+    </article>
+    <article id="cardG_alt" data-slug="g-alt">
+      <button class="shot" aria-haspopup="dialog"><img src="assets/g-alt-hero.webp?v=70ddf6b3cc01" alt="G-ALT · 구름 위 루루 대표 이미지 확대"></button>
+      <div class="copy"><div class="title"><b>G-ALT</b><h3>구름 위 루루</h3></div><p>하늘색 체크 키캡 위에서 구름 사이로 네 발을 뻗고 날아가요.</p></div>
+    </article>
+  </section>
+  <section class="compare" id="refs" aria-labelledby="refs-title">
+    <div>
+      <h2 id="refs-title">키보드에 올리면<br>어떤 느낌일까요?</h2>
+      <p>루루 장착 렌더와 키피스룸의 삥삥이 세트 실물 사진을 나란히 놓고 주변 키와의 크기 차이를 살펴보세요.</p>
+      <p>각도와 배율이 달라 실제 크기나 출력 품질을 그대로 비교하기는 어려워요. D는 옆에서 본 모습입니다.</p>
+      <a href="../v3/#refs">V3 시안과 다른 참고 사진 보기 ↗</a>
+    </div>
+    <div class="examples">
+      <figure>
+        <figcaption class="compare-title"><span>루루 · 장착 렌더</span>
+          <select aria-label="비교할 루루 디자인">
+            <option value="b">B</option><option value="d">D · 측면</option><option value="e">E</option><option value="g-alt" selected>G-ALT</option>
+          </select>
+        </figcaption>
+        <button class="shot" id="example" aria-haspopup="dialog"><img src="assets/g-alt-mounted.webp?v=70ddf6b3cc01" alt="G-ALT · 구름 위 루루 장착 이미지 확대"></button>
+      </figure>
+      <figure>
+        <figcaption class="compare-title"><span>키피스룸 · 실물 사진</span><a href="https://smartstore.naver.com/keypiece/products/13854978727" target="_blank" rel="noopener noreferrer">삥삥이 세트 ↗</a></figcaption>
+        <img src="../v3/keypiece-set.png?v=d25e9dff55bc" alt="키피스룸 삥삥이 세트 판매 사진" loading="lazy">
+      </figure>
+    </div>
+  </section>
+</main>
+<footer><div><span>루루 아티산 키캡 · 정식 디자인 4종</span><a href="#top">맨 위로 ↑</a></div></footer>
+<dialog aria-labelledby="large-title">
+  <div class="dialog-head"><h2 id="large-title"></h2><button class="close" autofocus>닫기 ×</button></div>
+  <img alt="">
+  <div class="switch">
+    <button id="prev" aria-label="이전 각도">← 이전</button>
+    <output aria-live="polite"></output>
+    <button id="next" aria-label="다음 각도">다음 →</button>
+  </div>
+</dialog>
+<script>
+const angles = [...document.querySelectorAll('[data-view]')];
+const cards = [...document.querySelectorAll('[data-slug]')];
+const dialog = document.querySelector('dialog');
+const example = document.querySelector('#example');
+const select = document.querySelector('select');
+let current = 0, detail = 0, selected;
+const nameOf = card => card.querySelector('b').textContent + ' · ' + card.querySelector('h3').textContent;
+function display(img, card, index, enlarge = true) {
+  const slug = card.dataset.slug;
+  const view = angles[index].dataset.view;
+  const label = view === 'mounted' && slug === 'd' ? '장착 측면' : angles[index].textContent;
+  img.src = 'assets/' + slug + '-' + view + '.webp?v=70ddf6b3cc01';
+  img.alt = nameOf(card) + ' ' + label + (enlarge ? ' 이미지 확대' : '');
+  return label;
+}
+angles.forEach((button, index) => button.onclick = () => {
+  current = index;
+  angles.forEach(item => item.setAttribute('aria-pressed', item === button));
+  cards.forEach(card => display(card.querySelector('img'), card, current));
+  document.querySelector('#cardD small').hidden = button.dataset.view !== 'mounted';
+});
+const compareCard = () => cards.find(card => card.dataset.slug === select.value);
+const mounted = angles.findIndex(button => button.dataset.view === 'mounted');
+select.onchange = () => display(example.querySelector('img'), compareCard(), mounted);
+select.onchange();
+function step(amount) {
+  detail = (detail + amount + angles.length) % angles.length;
+  const label = display(dialog.querySelector('img'), selected, detail, false);
+  dialog.querySelector('output').textContent = label + ' · ' + (detail + 1) + ' / ' + angles.length;
+}
+function show(card, index) {
+  selected = card;
+  detail = index;
+  dialog.querySelector('h2').textContent = nameOf(card);
+  step(0);
+  dialog.showModal();
+}
+cards.forEach(card => card.querySelector('button').onclick = () => show(card, current));
+example.onclick = () => show(compareCard(), mounted);
+dialog.querySelector('.close').onclick = () => dialog.close();
+dialog.querySelector('#prev').onclick = () => step(-1);
+dialog.querySelector('#next').onclick = () => step(1);
+dialog.onkeydown = event => {
+  if (event.key === 'ArrowRight') step(1);
+  if (event.key === 'ArrowLeft') step(-1);
+};
+dialog.onclick = event => {
+  if (event.target !== dialog) return;
+  const box = dialog.getBoundingClientRect();
+  if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+};
+const photo = dialog.querySelector('img');
+let start;
+photo.ontouchstart = event => { start = event.touches.length === 1 ? event.touches[0] : null; };
+photo.ontouchend = event => {
+  if (!start) return;
+  const end = event.changedTouches[0];
+  const dx = end.clientX - start.clientX;
+  if (Math.abs(dx) > Math.max(48, Math.abs(end.clientY - start.clientY) * 1.5)) step(dx < 0 ? 1 : -1);
+  start = null;
+};
+</script>
+</body>
+</html>
